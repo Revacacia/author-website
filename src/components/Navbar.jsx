@@ -42,7 +42,7 @@ export default function Navbar() {
             🛒
             <span className="cart-count">2</span>
           </button>
-          <a className="btn btn-red nav-cta" href="#buy">
+          <a className="btn btn-black nav-cta" href="#buy">
             Buy the Book
           </a>
         </div>
